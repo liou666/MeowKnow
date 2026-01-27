@@ -9,7 +9,7 @@ const geistSans = Geist({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://meowknow.app"),
-  title: "MeowKnow - Every cat you meet, discover who they are",
+  title: "MeowKnow - Every cat you meet, learn who they are",
   description: "Identify cat breeds with photos, build your personal cat collection. Syncs via iCloud.",
   keywords: ["cat breed recognition", "cat breeds", "identify cat", "cat collection", "MeowKnow"],
   authors: [{ name: "MeowKnow" }],
@@ -18,13 +18,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://meowknow.app",
     siteName: "MeowKnow",
-    title: "MeowKnow - Every cat you meet, discover who they are",
+    title: "MeowKnow - Every cat you meet, learn who they are",
     description: "Identify cat breeds with photos, build your personal cat collection.",
     images: [{ url: "/og-image.png", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "MeowKnow - Every cat you meet, discover who they are",
+    title: "MeowKnow - Every cat you meet, learn who they are",
     description: "Identify cat breeds with photos, build your personal cat collection.",
   },
   icons: {

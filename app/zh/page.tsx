@@ -166,7 +166,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-2">
-              <Image src="/logo.png" alt="猫知道" width={32} height={32} className="rounded-lg" />
+              <Image src="/logo.png" alt="猫知道" width={42} height={42} className="rounded-lg" />
               <span className="font-semibold text-lg">猫知道</span>
             </div>
             <a
@@ -213,7 +213,7 @@ export default function Home() {
                 <AppleIcon />
                 App Store 下载
               </a>
-              <p className="mt-4 text-sm text-text-secondary">iOS 17.0 及以上版本</p>
+              <p className="mt-4 text-sm text-text-secondary">免费使用 · iOS 17.0 及以上</p>
             </div>
 
             <div className="relative flex justify-center">
@@ -374,21 +374,13 @@ export default function Home() {
             <p className="text-text-secondary text-lg mb-8">
               每一只遇见的猫，都值得被记住
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a
-                href={APP_STORE_LINK}
-                className="btn-primary inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full text-white font-semibold text-lg"
-              >
-                <AppleIcon />
-                App Store 下载
-              </a>
-              <a
-                href="#features"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border border-[var(--border-color)] font-semibold text-lg hover:bg-card-bg transition-colors"
-              >
-                了解更多
-              </a>
-            </div>
+            <a
+              href={APP_STORE_LINK}
+              className="btn-primary inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full text-white font-semibold text-lg"
+            >
+              <AppleIcon />
+              App Store 下载
+            </a>
           </div>
         </div>
       </section>
@@ -398,7 +390,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-2">
-              <Image src="/logo.png" alt="猫知道" width={32} height={32} className="rounded-lg" />
+              <Image src="/logo.png" alt="猫知道" width={42} height={42} className="rounded-lg" />
               <span className="font-semibold">猫知道 MeowKnow</span>
             </div>
 
@@ -406,13 +398,13 @@ export default function Home() {
               <Link href="/zh/privacy" className="hover:text-primary transition-colors">隐私政策</Link>
               <Link href="/zh/terms" className="hover:text-primary transition-colors">使用条款</Link>
               <Link href="/zh/support" className="hover:text-primary transition-colors">帮助与支持</Link>
-              <span className="text-border-color">|</span>
-              <Link href="/" className="hover:text-primary transition-colors">English</Link>
             </div>
 
-            <p className="text-sm text-text-secondary">
-              © {new Date().getFullYear()} 猫知道
-            </p>
+            <div className="flex items-center gap-3 text-sm text-text-secondary">
+              <Link href="/" className="hover:text-primary transition-colors">English</Link>
+              <span className="text-border-color">|</span>
+              <span>© {new Date().getFullYear()} 猫知道</span>
+            </div>
           </div>
         </div>
       </footer>

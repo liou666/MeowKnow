@@ -116,7 +116,7 @@ export default function HomeEN() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-2">
-              <Image src="/logo.png" alt="MeowKnow" width={32} height={32} className="rounded-lg" />
+              <Image src="/logo.png" alt="MeowKnow" width={42} height={42} className="rounded-lg" />
               <span className="font-semibold text-lg">MeowKnow</span>
             </div>
             <a
@@ -138,7 +138,7 @@ export default function HomeEN() {
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-6">
                 <span className="gradient-text">MeowKnow</span>
                 <br />
-                <span className="text-foreground">Every cat you meet, discover who they are</span>
+                <span className="text-foreground">Every cat you meet, learn who they are</span>
               </h1>
               <p className="text-lg sm:text-xl text-text-secondary mb-8 leading-relaxed">
                 Identify cat breeds with photos, build your personal cat collection
@@ -163,7 +163,7 @@ export default function HomeEN() {
                 <AppleIcon />
                 Download on App Store
               </a>
-              <p className="mt-4 text-sm text-text-secondary">Requires iOS 17.0 or later</p>
+              <p className="mt-4 text-sm text-text-secondary">Free to use · iOS 17.0+</p>
             </div>
 
             <div className="relative flex justify-center">
@@ -296,21 +296,13 @@ export default function HomeEN() {
             <p className="text-text-secondary text-lg mb-8">
               Every cat you meet deserves to be remembered
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a
-                href={APP_STORE_LINK}
-                className="btn-primary inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full text-white font-semibold text-lg"
-              >
-                <AppleIcon />
-                Download on App Store
-              </a>
-              <a
-                href="#features"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border border-[var(--border-color)] font-semibold text-lg hover:bg-card-bg transition-colors"
-              >
-                Learn More
-              </a>
-            </div>
+            <a
+              href={APP_STORE_LINK}
+              className="btn-primary inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full text-white font-semibold text-lg"
+            >
+              <AppleIcon />
+              Download on App Store
+            </a>
           </div>
         </div>
       </section>
@@ -320,7 +312,7 @@ export default function HomeEN() {
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-2">
-              <Image src="/logo.png" alt="MeowKnow" width={32} height={32} className="rounded-lg" />
+              <Image src="/logo.png" alt="MeowKnow" width={42} height={42} className="rounded-lg" />
               <span className="font-semibold">MeowKnow</span>
             </div>
 
@@ -328,13 +320,13 @@ export default function HomeEN() {
               <Link href="/privacy" className="hover:text-primary transition-colors">Privacy Policy</Link>
               <Link href="/terms" className="hover:text-primary transition-colors">Terms of Use</Link>
               <Link href="/support" className="hover:text-primary transition-colors">Support</Link>
-              <span className="text-border-color">|</span>
-              <Link href="/zh" className="hover:text-primary transition-colors">中文</Link>
             </div>
 
-            <p className="text-sm text-text-secondary">
-              © {new Date().getFullYear()} MeowKnow
-            </p>
+            <div className="flex items-center gap-3 text-sm text-text-secondary">
+              <Link href="/zh" className="hover:text-primary transition-colors">中文</Link>
+              <span className="text-border-color">|</span>
+              <span>© {new Date().getFullYear()} MeowKnow</span>
+            </div>
           </div>
         </div>
       </footer>
