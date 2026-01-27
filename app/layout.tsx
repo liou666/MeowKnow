@@ -10,7 +10,7 @@ const geistSans = Geist({
 export const metadata: Metadata = {
   metadataBase: new URL("https://meowknow.app"),
   title: "猫知道 MeowKnow - 遇见每一只猫，认识它是谁",
-  description: "AI 智能识别猫咪品种，建立专属于你的猫咪图鉴。支持 73+ 品种识别，6 维度养护建议，记录每一次与猫咪的相遇。",
+  description: "AI 智能识别猫咪品种，建立专属于你的猫咪图鉴。支持 70+ 品种识别，6 维度养护建议，记录每一次与猫咪的相遇。",
   keywords: ["猫咪品种识别", "AI 识别猫咪", "猫咪图鉴", "猫咪品种大全", "养猫指南", "铲屎官必备", "MeowKnow", "猫知道"],
   authors: [{ name: "猫知道" }],
   openGraph: {

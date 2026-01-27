@@ -1,9 +1,10 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
-const APP_STORE_LINK = "#";
+const APP_STORE_LINK = "https://apps.apple.com/app/id6758228626";
 
 const AppleIcon = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
@@ -159,18 +160,18 @@ export default function Home() {
                 <span className="text-foreground">遇见每一只猫，认识它是谁</span>
               </h1>
               <p className="text-lg sm:text-xl text-text-secondary mb-8 leading-relaxed">
-                AI 智能识别猫咪品种，建立专属于你的猫咪图鉴
+                拍照识别猫咪品种，收集你的专属猫咪图鉴
               </p>
 
               <div className="flex flex-wrap justify-center lg:justify-start gap-3 mb-8">
                 <span className="badge px-4 py-2 text-sm font-medium flex items-center gap-2">
-                  🐱 <AnimatedCounter end={73} suffix="+" /> 品种识别
+                  🐱 74 种常见品种
                 </span>
                 <span className="badge px-4 py-2 text-sm font-medium flex items-center gap-2">
-                  📸 拍照即识别
+                  📸 拍照识别
                 </span>
                 <span className="badge px-4 py-2 text-sm font-medium flex items-center gap-2">
-                  📖 个人猫咪图鉴
+                  ☁️ iCloud 自动同步
                 </span>
               </div>
 
@@ -218,14 +219,14 @@ export default function Home() {
           <div className="grid sm:grid-cols-2 gap-6 sm:gap-8">
             <FeatureCard
               icon="📸"
-              title="拍张照片，秒知品种"
-              description="遇见一只可爱的猫咪？拿起手机拍一张照片，AI 立即识别它的品种。无论是优雅的英国短毛还是活泼的橘猫，都能准确识别。"
+              title="拍张照片，快速识别品种"
+              description="遇见一只可爱的猫咪？拿起手机拍一张照片，AI 帮你识别它的品种。支持英国短毛、布偶、橘猫等 70+ 品种，清晰正面照识别效果更佳。"
               highlights={[
                 "实时相机识别",
                 "从相册选择照片识别",
                 "智能物体分割，突出猫咪主体",
                 "支持给识别的猫咪取名字",
-                "自动记录拍摄位置",
+                "可选记录拍摄地点",
               ]}
             />
             <FeatureCard
@@ -241,8 +242,8 @@ export default function Home() {
             />
             <FeatureCard
               icon="🐱"
-              title="73+ 品种，完整资料库"
-              description="涵盖 73 个猫咪品种的完整资料库。从英国短毛猫到布偶猫，从暹罗猫到缅因猫，每个品种都有详细的介绍和养护建议。"
+              title="70+ 品种资料库"
+              description="收录 70 个常见猫咪品种的基本信息，包括品种简介、被毛特征、起源地等，方便你了解遇见的每一只猫。"
               highlights={[
                 "短毛猫 (27种): 英国短毛猫、美国短毛猫、暹罗猫...",
                 "长毛猫 (24种): 布偶猫、缅因猫、波斯猫...",
@@ -252,13 +253,12 @@ export default function Home() {
             />
             <FeatureCard
               icon="💡"
-              title="6 维度养护建议，科学养猫"
-              description="针对每个品种提供专业的养护建议，涵盖毛发护理、饮食喂养、运动需求、社交陪伴、健康预防、居住环境 6 大维度。"
+              title="品种资料与养护要点"
+              description="每个品种都配有基本资料和养护参考，帮助你更好地了解和照顾猫咪。"
               highlights={[
-                "品种简介 (200+ 字详细描述)",
-                "被毛特征描述",
-                "起源地信息",
-                "趣味知识",
+                "品种简介与被毛特征",
+                "起源地与趣味知识",
+                "6 维度养护参考（梳理、饮食、运动等）",
               ]}
             />
           </div>
@@ -269,9 +269,9 @@ export default function Home() {
       <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-transparent via-primary/5 to-transparent">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4">6 维度养护体系</h2>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4">6 维度养护参考</h2>
             <p className="text-text-secondary text-lg max-w-2xl mx-auto">
-              每个品种都配有专业的养护建议，帮你避免养护误区
+              每个品种都整理了养护相关信息，供你参考
             </p>
           </div>
 
@@ -286,41 +286,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Screenshots Section */}
-      <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-transparent via-primary/5 to-transparent">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4">应用预览</h2>
-            <p className="text-text-secondary text-lg">简洁直观的界面设计</p>
-          </div>
-
-          <div className="flex gap-4 sm:gap-6 overflow-x-auto pb-4 snap-x snap-mandatory">
-            {[
-              { title: "引导页", desc: "温馨的首次打开体验" },
-              { title: "图鉴页面", desc: "收集的猫咪和品种统计" },
-              { title: "识别页面", desc: "相机识别界面" },
-              { title: "识别结果", desc: "品种信息展示" },
-              { title: "品种详情", desc: "完整的养护建议" },
-            ].map((item, index) => (
-              <div key={index} className="snap-center flex-shrink-0 w-48 sm:w-56">
-                <div className="card p-3">
-                  <div className="aspect-[9/16] rounded-lg bg-gradient-to-br from-primary-light/20 to-primary/20 flex items-center justify-center mb-3">
-                    <div className="text-center">
-                      <div className="text-3xl mb-2">📱</div>
-                      <p className="text-xs text-text-secondary px-2">截图占位</p>
-                    </div>
-                  </div>
-                  <h4 className="font-medium text-sm mb-1">{item.title}</h4>
-                  <p className="text-xs text-text-secondary">{item.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Testimonials Section */}
-      <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+      {/* <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4">铲屎官们都在用</h2>
@@ -345,7 +312,7 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Bottom CTA */}
       <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
@@ -386,9 +353,9 @@ export default function Home() {
             </div>
 
             <div className="flex flex-wrap justify-center gap-6 text-sm text-text-secondary">
-              <a href="#" className="hover:text-primary transition-colors">隐私政策</a>
-              <a href="#" className="hover:text-primary transition-colors">使用条款</a>
-              <a href="mailto:support@meowknow.app" className="hover:text-primary transition-colors">联系我们</a>
+              <Link href="/privacy" className="hover:text-primary transition-colors">隐私政策</Link>
+              <Link href="/terms" className="hover:text-primary transition-colors">使用条款</Link>
+              <Link href="/support" className="hover:text-primary transition-colors">帮助与支持</Link>
             </div>
 
             <p className="text-sm text-text-secondary">
