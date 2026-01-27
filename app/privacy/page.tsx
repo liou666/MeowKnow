@@ -2,11 +2,11 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata = {
-  title: "隐私政策 - 猫知道 MeowKnow",
-  description: "猫知道 MeowKnow 隐私政策",
+  title: "Privacy Policy - MeowKnow",
+  description: "MeowKnow Privacy Policy",
 };
 
-export default function PrivacyPage() {
+export default function PrivacyPageEN() {
   return (
     <div className="min-h-screen bg-background">
       {/* Navigation */}
@@ -14,8 +14,8 @@ export default function PrivacyPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <Link href="/" className="flex items-center gap-2">
-              <Image src="/logo.png" alt="猫知道" width={32} height={32} className="rounded-lg" />
-              <span className="font-semibold text-lg">猫知道</span>
+              <Image src="/logo.png" alt="MeowKnow" width={32} height={32} className="rounded-lg" />
+              <span className="font-semibold text-lg">MeowKnow</span>
             </Link>
           </div>
         </div>
@@ -23,96 +23,96 @@ export default function PrivacyPage() {
 
       <main className="pt-24 pb-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto">
-          <h1 className="text-3xl font-bold mb-8">隐私政策</h1>
+          <h1 className="text-3xl font-bold mb-8">Privacy Policy</h1>
 
           <div className="prose prose-neutral dark:prose-invert max-w-none space-y-6 text-text-secondary">
-            <p className="text-sm">最后更新日期：2025 年 1 月</p>
+            <p className="text-sm">Last updated: January 2025</p>
 
             <section className="space-y-4">
-              <h2 className="text-xl font-semibold text-foreground">概述</h2>
+              <h2 className="text-xl font-semibold text-foreground">Overview</h2>
               <p>
-                猫知道（以下简称"我们"）非常重视您的隐私与个人信息保护。本隐私政策用于说明我们在您使用本应用时，如何收集、使用和保护您的相关信息。
+                MeowKnow (&quot;we&quot;) values your privacy and personal information protection. This Privacy Policy explains how we collect, use, and protect your information when you use our app.
               </p>
             </section>
 
             <section className="space-y-4">
-              <h2 className="text-xl font-semibold text-foreground">信息收集</h2>
-              <p>在您使用本应用的过程中，我们可能会收集以下信息：</p>
+              <h2 className="text-xl font-semibold text-foreground">Information Collection</h2>
+              <p>When you use our app, we may collect the following information:</p>
 
               <div className="space-y-4">
                 <div>
-                  <h3 className="font-medium text-foreground">1. 照片数据</h3>
-                  <p>您拍摄或选择用于猫咪品种识别的照片。</p>
-                  <p>这些照片仅用于完成识别功能，默认仅在您的设备本地处理，不会被我们存储或用于其他用途。</p>
+                  <h3 className="font-medium text-foreground">1. Photo Data</h3>
+                  <p>Photos you take or select for cat breed recognition.</p>
+                  <p>These photos are only used for recognition and are processed locally on your device by default. We do not store or use them for other purposes.</p>
                 </div>
 
                 <div>
-                  <h3 className="font-medium text-foreground">2. 位置信息（可选）</h3>
-                  <p>在您明确授权的情况下，我们可能会记录拍摄时的位置信息，用于在应用内展示您的猫咪收集足迹。</p>
-                  <p>位置信息为可选权限，您可以随时在系统设置中关闭。</p>
+                  <h3 className="font-medium text-foreground">2. Location Information (Optional)</h3>
+                  <p>With your explicit permission, we may record the location when you take photos to display your cat collection footprint within the app.</p>
+                  <p>Location is an optional permission that you can disable at any time in system settings.</p>
                 </div>
 
                 <div>
-                  <h3 className="font-medium text-foreground">3. 设备信息</h3>
-                  <p>我们可能收集有限的设备信息（如系统版本、设备型号），用于提升应用稳定性和优化用户体验。该信息不用于识别您的个人身份。</p>
+                  <h3 className="font-medium text-foreground">3. Device Information</h3>
+                  <p>We may collect limited device information (such as system version and device model) to improve app stability and optimize user experience. This information is not used to identify you personally.</p>
                 </div>
               </div>
             </section>
 
             <section className="space-y-4">
-              <h2 className="text-xl font-semibold text-foreground">信息使用</h2>
-              <p>我们收集的信息仅用于以下目的：</p>
+              <h2 className="text-xl font-semibold text-foreground">Information Use</h2>
+              <p>The information we collect is only used for:</p>
               <ul className="list-disc pl-6 space-y-2">
-                <li>提供猫咪品种识别功能</li>
-                <li>记录并展示您的猫咪图鉴与收集进度</li>
-                <li>改进应用功能与用户体验</li>
+                <li>Providing cat breed recognition features</li>
+                <li>Recording and displaying your cat collection and progress</li>
+                <li>Improving app features and user experience</li>
               </ul>
             </section>
 
             <section className="space-y-4">
-              <h2 className="text-xl font-semibold text-foreground">数据存储</h2>
+              <h2 className="text-xl font-semibold text-foreground">Data Storage</h2>
               <p>
-                您的猫咪图鉴与识别记录将存储在您的设备本地，并通过 Apple 提供的 iCloud 服务在您的设备之间进行同步。
+                Your cat collection and recognition records are stored locally on your device and synced across your devices via Apple&apos;s iCloud service.
               </p>
               <p>
-                同步数据与您的 Apple ID 绑定，我们不会访问、存储或处理您的 iCloud 数据内容，也不会将数据存储在我们自有的服务器上。
-              </p>
-            </section>
-
-            <section className="space-y-4">
-              <h2 className="text-xl font-semibold text-foreground">第三方服务</h2>
-              <p>
-                为实现部分功能（如图像识别），本应用可能会使用第三方技术服务。
-              </p>
-              <p>
-                在此过程中，相关数据将仅用于完成对应功能，并不会被用于广告或其他商业用途。
-              </p>
-              <p>
-                第三方服务提供方将遵循其各自的隐私政策。
+                Synced data is tied to your Apple ID. We do not access, store, or process your iCloud data, nor do we store data on our own servers.
               </p>
             </section>
 
             <section className="space-y-4">
-              <h2 className="text-xl font-semibold text-foreground">您的权利</h2>
-              <p>您拥有以下权利：</p>
+              <h2 className="text-xl font-semibold text-foreground">Third-Party Services</h2>
+              <p>
+                To provide certain features (such as image recognition), our app may use third-party technical services.
+              </p>
+              <p>
+                In this process, relevant data is only used to complete the corresponding function and will not be used for advertising or other commercial purposes.
+              </p>
+              <p>
+                Third-party service providers follow their respective privacy policies.
+              </p>
+            </section>
+
+            <section className="space-y-4">
+              <h2 className="text-xl font-semibold text-foreground">Your Rights</h2>
+              <p>You have the right to:</p>
               <ul className="list-disc pl-6 space-y-2">
-                <li>访问和管理您的应用内数据</li>
-                <li>通过清除应用数据或卸载应用删除相关信息</li>
-                <li>拒绝或撤回位置等可选权限授权</li>
+                <li>Access and manage your in-app data</li>
+                <li>Delete your information by clearing app data or uninstalling the app</li>
+                <li>Refuse or revoke optional permissions such as location access</li>
               </ul>
             </section>
 
             <section className="space-y-4">
-              <h2 className="text-xl font-semibold text-foreground">政策更新</h2>
+              <h2 className="text-xl font-semibold text-foreground">Policy Updates</h2>
               <p>
-                我们可能会不时更新本隐私政策。更新后的内容将通过应用内或本页面进行说明。
+                We may update this Privacy Policy from time to time. Updated content will be announced within the app or on this page.
               </p>
             </section>
 
             <section className="space-y-4">
-              <h2 className="text-xl font-semibold text-foreground">联系我们</h2>
+              <h2 className="text-xl font-semibold text-foreground">Contact Us</h2>
               <p>
-                如您对本隐私政策有任何疑问，请通过以下方式联系我们：
+                If you have any questions about this Privacy Policy, please contact us at:
               </p>
               <p>
                 <a href="mailto:support@meowknow.app" className="text-primary hover:underline">support@meowknow.app</a>
@@ -124,8 +124,9 @@ export default function PrivacyPage() {
 
       {/* Footer */}
       <footer className="py-8 px-4 sm:px-6 lg:px-8 border-t border-[var(--border-color)]">
-        <div className="max-w-6xl mx-auto text-center text-sm text-text-secondary">
-          <p>© {new Date().getFullYear()} 猫知道 MeowKnow</p>
+        <div className="max-w-6xl mx-auto flex justify-between items-center text-sm text-text-secondary">
+          <p>© {new Date().getFullYear()} MeowKnow</p>
+          <Link href="/zh/privacy" className="hover:text-primary transition-colors">中文</Link>
         </div>
       </footer>
     </div>

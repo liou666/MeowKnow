@@ -9,23 +9,23 @@ const geistSans = Geist({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://meowknow.app"),
-  title: "猫知道 MeowKnow - 遇见每一只猫，认识它是谁",
-  description: "拍照识别猫咪品种，收集你的专属猫咪图鉴。支持 iCloud 自动同步。",
-  keywords: ["猫咪品种识别", "猫品种", "识猫", "猫咪图鉴", "猫知道", "MeowKnow"],
-  authors: [{ name: "猫知道" }],
+  title: "MeowKnow - Every cat you meet, discover who they are",
+  description: "Identify cat breeds with photos, build your personal cat collection. Syncs via iCloud.",
+  keywords: ["cat breed recognition", "cat breeds", "identify cat", "cat collection", "MeowKnow"],
+  authors: [{ name: "MeowKnow" }],
   openGraph: {
     type: "website",
-    locale: "zh_CN",
+    locale: "en_US",
     url: "https://meowknow.app",
-    siteName: "猫知道 MeowKnow",
-    title: "猫知道 MeowKnow - 遇见每一只猫，认识它是谁",
-    description: "拍照识别猫咪品种，收集你的专属猫咪图鉴。",
+    siteName: "MeowKnow",
+    title: "MeowKnow - Every cat you meet, discover who they are",
+    description: "Identify cat breeds with photos, build your personal cat collection.",
     images: [{ url: "/og-image.png", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "猫知道 MeowKnow - 遇见每一只猫，认识它是谁",
-    description: "拍照识别猫咪品种，收集你的专属猫咪图鉴。",
+    title: "MeowKnow - Every cat you meet, discover who they are",
+    description: "Identify cat breeds with photos, build your personal cat collection.",
   },
   icons: {
     icon: "/favicon.ico",
@@ -39,7 +39,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="zh-CN">
+    <html lang="en">
       <body className={`${geistSans.variable} antialiased`}>
         {children}
       </body>

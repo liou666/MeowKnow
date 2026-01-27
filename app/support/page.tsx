@@ -2,11 +2,11 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata = {
-  title: "帮助与支持 - 猫知道 MeowKnow",
-  description: "猫知道 MeowKnow 帮助与支持",
+  title: "Help & Support - MeowKnow",
+  description: "MeowKnow Help & Support",
 };
 
-export default function SupportPage() {
+export default function SupportPageEN() {
   return (
     <div className="min-h-screen bg-background">
       {/* Navigation */}
@@ -14,8 +14,8 @@ export default function SupportPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <Link href="/" className="flex items-center gap-2">
-              <Image src="/logo.png" alt="猫知道" width={32} height={32} className="rounded-lg" />
-              <span className="font-semibold text-lg">猫知道</span>
+              <Image src="/logo.png" alt="MeowKnow" width={32} height={32} className="rounded-lg" />
+              <span className="font-semibold text-lg">MeowKnow</span>
             </Link>
           </div>
         </div>
@@ -23,14 +23,14 @@ export default function SupportPage() {
 
       <main className="pt-24 pb-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto">
-          <h1 className="text-3xl font-bold mb-8">帮助与支持</h1>
+          <h1 className="text-3xl font-bold mb-8">Help & Support</h1>
 
           <div className="space-y-8">
             {/* Contact Section */}
             <section className="card p-6 sm:p-8">
-              <h2 className="text-xl font-semibold mb-4">联系我们</h2>
+              <h2 className="text-xl font-semibold mb-4">Contact Us</h2>
               <p className="text-text-secondary mb-4">
-                如果您在使用过程中有任何问题、建议或反馈，欢迎通过以下方式联系我们：
+                If you have any questions, suggestions, or feedback, feel free to contact us:
               </p>
               <a
                 href="mailto:support@meowknow.app"
@@ -45,60 +45,60 @@ export default function SupportPage() {
 
             {/* FAQ Section */}
             <section className="card p-6 sm:p-8">
-              <h2 className="text-xl font-semibold mb-6">常见问题</h2>
+              <h2 className="text-xl font-semibold mb-6">FAQ</h2>
               <div className="space-y-6">
                 <div>
-                  <h3 className="font-medium mb-2">识别结果不准确怎么办？</h3>
+                  <h3 className="font-medium mb-2">What if the recognition result is inaccurate?</h3>
                   <p className="text-text-secondary text-sm">
-                    猫咪品种识别结果会受到照片清晰度、光线条件、拍摄角度等因素影响。建议拍摄清晰的正面照片以获得更好的识别效果。
+                    Cat breed recognition can be affected by photo clarity, lighting conditions, and shooting angle. We recommend taking clear front-facing photos for better results.
                   </p>
                   <p className="text-text-secondary text-sm mt-1">
-                    识别结果仅供参考，不构成专业或权威判断。
+                    Recognition results are for reference only and do not constitute professional or authoritative judgment.
                   </p>
                 </div>
                 <div>
-                  <h3 className="font-medium mb-2">我的数据存储在哪里？</h3>
+                  <h3 className="font-medium mb-2">Where is my data stored?</h3>
                   <p className="text-text-secondary text-sm">
-                    您的猫咪图鉴与识别记录会存储在您的设备本地，并通过 Apple iCloud 自动同步到您的其他设备。
+                    Your cat collection and recognition records are stored locally on your device and automatically synced to your other devices via Apple iCloud.
                   </p>
                   <p className="text-text-secondary text-sm mt-1">
-                    所有数据均与您的 Apple ID 绑定，我们无法访问、查看或读取您的 iCloud 数据内容。
+                    All data is tied to your Apple ID. We cannot access, view, or read your iCloud data.
                   </p>
                 </div>
                 <div>
-                  <h3 className="font-medium mb-2">如何删除我的数据？</h3>
+                  <h3 className="font-medium mb-2">How do I delete my data?</h3>
                   <p className="text-text-secondary text-sm">
-                    您可以在应用内清除本地数据，并在系统设置中关闭本应用的 iCloud 同步。
+                    You can clear local data within the app and disable iCloud sync for this app in system settings.
                   </p>
                   <p className="text-text-secondary text-sm mt-1">
-                    卸载应用后，本地数据将被删除；iCloud 中的同步数据可由您在系统的 iCloud 设置中进行管理和删除。
+                    After uninstalling, local data will be deleted. iCloud synced data can be managed and deleted in your system&apos;s iCloud settings.
                   </p>
                 </div>
                 <div>
-                  <h3 className="font-medium mb-2">支持哪些猫咪品种？</h3>
+                  <h3 className="font-medium mb-2">Which cat breeds are supported?</h3>
                   <p className="text-text-secondary text-sm">
-                    目前支持 70+ 种常见猫咪品种的识别，涵盖短毛猫、长毛猫、卷毛猫及部分特殊品种。
+                    Currently supports recognition of 70+ common cat breeds, including shorthair, longhair, curly, and some special breeds.
                   </p>
                   <p className="text-text-secondary text-sm mt-1">
-                    品种库将持续优化与更新。
+                    The breed database will continue to be optimized and updated.
                   </p>
                 </div>
                 <div>
-                  <h3 className="font-medium mb-2">需要联网才能使用吗？</h3>
+                  <h3 className="font-medium mb-2">Do I need internet to use the app?</h3>
                   <p className="text-text-secondary text-sm">
-                    猫咪品种识别功能需要联网使用。
+                    Cat breed recognition requires an internet connection.
                   </p>
                   <p className="text-text-secondary text-sm mt-1">
-                    已收集的猫咪图鉴内容及品种资料可在离线状态下浏览。
+                    Your collected cat collection and breed information can be browsed offline.
                   </p>
                 </div>
                 <div>
-                  <h3 className="font-medium mb-2">应用是否会获取我的位置信息？</h3>
+                  <h3 className="font-medium mb-2">Does the app access my location?</h3>
                   <p className="text-text-secondary text-sm">
-                    仅在您明确授权的情况下，应用才会记录拍摄时的位置信息，用于在应用内展示您的猫咪收集足迹。
+                    Only with your explicit permission will the app record the location when you take photos, used to display your cat collection footprint within the app.
                   </p>
                   <p className="text-text-secondary text-sm mt-1">
-                    您可以随时在系统设置中关闭该权限。
+                    You can disable this permission at any time in system settings.
                   </p>
                 </div>
               </div>
@@ -106,10 +106,10 @@ export default function SupportPage() {
 
             {/* App Info */}
             <section className="card p-6 sm:p-8">
-              <h2 className="text-xl font-semibold mb-4">关于应用</h2>
+              <h2 className="text-xl font-semibold mb-4">About the App</h2>
               <div className="space-y-2 text-text-secondary text-sm">
-                <p><strong>应用名称：</strong>猫知道 MeowKnow</p>
-                <p><strong>系统要求：</strong>iOS 17.0 及以上版本</p>
+                <p><strong>App Name:</strong> MeowKnow</p>
+                <p><strong>System Requirements:</strong> iOS 17.0 or later</p>
               </div>
             </section>
           </div>
@@ -118,8 +118,9 @@ export default function SupportPage() {
 
       {/* Footer */}
       <footer className="py-8 px-4 sm:px-6 lg:px-8 border-t border-[var(--border-color)]">
-        <div className="max-w-6xl mx-auto text-center text-sm text-text-secondary">
-          <p>© {new Date().getFullYear()} 猫知道 MeowKnow</p>
+        <div className="max-w-6xl mx-auto flex justify-between items-center text-sm text-text-secondary">
+          <p>© {new Date().getFullYear()} MeowKnow</p>
+          <Link href="/zh/support" className="hover:text-primary transition-colors">中文</Link>
         </div>
       </footer>
     </div>
