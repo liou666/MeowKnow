@@ -87,12 +87,10 @@ function useFadeInOnScroll() {
 }
 
 function FeatureCard({
-  icon,
   title,
   description,
   highlights,
 }: {
-  icon: string;
   title: string;
   description: string;
   highlights: string[];
@@ -100,9 +98,6 @@ function FeatureCard({
   const ref = useFadeInOnScroll();
   return (
     <section ref={ref} className="card p-6 sm:p-8 opacity-0">
-      <div className="feature-icon w-14 h-14 flex items-center justify-center mb-5 text-3xl">
-        {icon}
-      </div>
       <h3 className="text-xl sm:text-2xl font-semibold mb-3">{title}</h3>
       <p className="text-text-secondary mb-5 leading-relaxed">{description}</p>
       <ul className="space-y-2">
@@ -117,15 +112,51 @@ function FeatureCard({
   );
 }
 
-function CareDimensionCard({ emoji, title, description }: { emoji: string; title: string; description: string }) {
+function CareDimensionCard({ icon, title, description }: { icon: React.ReactNode; title: string; description: string }) {
   return (
     <div className="card p-4 sm:p-5 text-center">
-      <div className="text-3xl mb-2">{emoji}</div>
+      <div className="w-8 h-8 mx-auto mb-2 text-primary">{icon}</div>
       <h4 className="font-semibold mb-1">{title}</h4>
       <p className="text-sm text-text-secondary">{description}</p>
     </div>
   );
 }
+
+// Line icons for care dimensions
+const CareIcons = {
+  grooming: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M4 20h16M4 20v-4a2 2 0 012-2h12a2 2 0 012 2v4M8 14V6a2 2 0 012-2h4a2 2 0 012 2v8" />
+    </svg>
+  ),
+  diet: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M18 8a6 6 0 00-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 01-3.46 0" />
+    </svg>
+  ),
+  exercise: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <circle cx="12" cy="12" r="10" />
+      <path d="M12 6v6l4 2" />
+    </svg>
+  ),
+  social: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+    </svg>
+  ),
+  health: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+    </svg>
+  ),
+  environment: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+      <polyline points="9,22 9,12 15,12 15,22" />
+    </svg>
+  ),
+};
 
 export default function Home() {
   return (
@@ -165,7 +196,7 @@ export default function Home() {
 
               <div className="flex flex-wrap justify-center lg:justify-start gap-3 mb-8">
                 <span className="badge px-4 py-2 text-sm font-medium flex items-center gap-2">
-                  🐱 74 种常见品种
+                   70+ 种常见品种
                 </span>
                 <span className="badge px-4 py-2 text-sm font-medium flex items-center gap-2">
                   📸 拍照识别
@@ -218,7 +249,6 @@ export default function Home() {
 
           <div className="grid sm:grid-cols-2 gap-6 sm:gap-8">
             <FeatureCard
-              icon="📸"
               title="拍张照片，快速识别品种"
               description="遇见一只可爱的猫咪？拿起手机拍一张照片，AI 帮你识别它的品种。支持英国短毛、布偶、橘猫等 70+ 品种，清晰正面照识别效果更佳。"
               highlights={[
@@ -230,7 +260,6 @@ export default function Home() {
               ]}
             />
             <FeatureCard
-              icon="📖"
               title="建立你的猫咪图鉴"
               description="每一只遇见的猫，都成为你故事的一部分。收集不同品种的猫咪，解锁品种图鉴，查看你的收集足迹遍布了哪些城市。"
               highlights={[
@@ -241,7 +270,6 @@ export default function Home() {
               ]}
             />
             <FeatureCard
-              icon="🐱"
               title="70+ 品种资料库"
               description="收录 70 个常见猫咪品种的基本信息，包括品种简介、被毛特征、起源地等，方便你了解遇见的每一只猫。"
               highlights={[
@@ -252,7 +280,6 @@ export default function Home() {
               ]}
             />
             <FeatureCard
-              icon="💡"
               title="品种资料与养护要点"
               description="每个品种都配有基本资料和养护参考，帮助你更好地了解和照顾猫咪。"
               highlights={[
@@ -276,12 +303,12 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
-            <CareDimensionCard emoji="🪮" title="梳理" description="毛发护理频率与方法" />
-            <CareDimensionCard emoji="🍽️" title="饮食" description="喂食建议与营养需求" />
-            <CareDimensionCard emoji="🏃" title="运动" description="活动量与玩耍建议" />
-            <CareDimensionCard emoji="💕" title="社交" description="性格特点与陪伴需求" />
-            <CareDimensionCard emoji="💊" title="健康" description="常见疾病与预防" />
-            <CareDimensionCard emoji="🏠" title="环境" description="居住环境要求" />
+            <CareDimensionCard icon={CareIcons.grooming} title="梳理" description="毛发护理频率与方法" />
+            <CareDimensionCard icon={CareIcons.diet} title="饮食" description="喂食建议与营养需求" />
+            <CareDimensionCard icon={CareIcons.exercise} title="运动" description="活动量与玩耍建议" />
+            <CareDimensionCard icon={CareIcons.social} title="社交" description="性格特点与陪伴需求" />
+            <CareDimensionCard icon={CareIcons.health} title="健康" description="常见疾病与预防" />
+            <CareDimensionCard icon={CareIcons.environment} title="环境" description="居住环境要求" />
           </div>
         </div>
       </section>
@@ -313,6 +340,31 @@ export default function Home() {
           </div>
         </div>
       </section> */}
+
+      {/* Value Proposition Section */}
+      <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-12 text-center">为什么选择猫知道</h2>
+          <div className="grid sm:grid-cols-2 gap-8 sm:gap-10">
+            <div className="space-y-2">
+              <h3 className="font-semibold text-lg">不是一次识别，而是持续收集</h3>
+              <p className="text-text-secondary">每一次遇见，都会成为你的猫咪图鉴的一部分。</p>
+            </div>
+            <div className="space-y-2">
+              <h3 className="font-semibold text-lg">不只是品种名字，而是完整了解</h3>
+              <p className="text-text-secondary">查看每个品种的基本资料与养护参考，慢慢认识它。</p>
+            </div>
+            <div className="space-y-2">
+              <h3 className="font-semibold text-lg">数据只属于你</h3>
+              <p className="text-text-secondary">所有记录保存在本地，并通过 iCloud 自动同步。</p>
+            </div>
+            <div className="space-y-2">
+              <h3 className="font-semibold text-lg">简单、安静、不打扰</h3>
+              <p className="text-text-secondary">界面简洁，专注识别与收集体验。</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Bottom CTA */}
       <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
