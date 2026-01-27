@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     description: "Identify cat breeds with photos, build your personal cat collection.",
   },
   icons: {
-    icon: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
+    icon: "/logo.png",
+    apple: "/logo.png",
   },
 };
 
