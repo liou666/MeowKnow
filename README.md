@@ -6,27 +6,32 @@
 
 ---
 
+MeowKnow is an AI-powered cat breed recognition app that helps you identify every cat you encounter.
+
 MeowKnow 是一款 AI 驱动的猫咪品种识别应用，帮助你认识遇见的每一只猫。
 
-## 主要功能
+## Features | 主要功能
 
-- **智能识别** - 拍照即可识别猫咪品种，AI 秒级响应
-- **品种百科** - 了解 70+ 品种的性格、习性与养护知识
-- **猫咪收藏** - 记录你遇见的每一只猫，打造专属图鉴
-- **iCloud 同步** - 数据安全存储，多设备无缝同步
+- **Smart Recognition | 智能识别** - Snap a photo to instantly identify cat breeds with AI
+- **Breed Encyclopedia | 品种百科** - Explore 70+ breeds with personality traits and care guides
+- **Cat Collection | 猫咪收藏** - Build your personal catalog of every cat you meet
+- **iCloud Sync | iCloud 同步** - Secure storage with seamless multi-device sync
 
-## 下载
+## Download | 下载
 
 [![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/app/id6758228626)
 
-**免费使用 · iOS 17.0 及以上**
+**Free to use · iOS 17.0+**
 
-## 网站
+## Website | 网站
 
-- 官网: [meowknow.app](https://meowknow.app)
+- English: [meowknow.app](https://meowknow.app)
 - 中文: [meowknow.app/zh](https://meowknow.app/zh)
+- Français: [meowknow.app/fr](https://meowknow.app/fr)
 
-## 联系我们
+## Contact | 联系我们
+
+For questions or feedback, please use the in-app feedback feature.
 
 如有问题或建议，欢迎通过 App 内反馈功能联系我们。
 
