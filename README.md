@@ -1,8 +1,12 @@
-<img src="public/logo.png" width="80" height="80" alt="MeowKnow">
+<p align="center">
+  <img src="public/logo.png" width="100" height="100" alt="MeowKnow">
+</p>
 
-# MeowKnow
+<h1 align="center">MeowKnow</h1>
 
-**Every cat you meet, learn who they are**
+<p align="center">
+  <strong>Every cat you meet, learn who they are</strong>
+</p>
 
 ---
 

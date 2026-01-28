@@ -1,8 +1,12 @@
-<img src="public/logo.png" width="80" height="80" alt="猫知道">
+<p align="center">
+  <img src="public/logo.png" width="100" height="100" alt="猫知道">
+</p>
 
-# 猫知道 MeowKnow
+<h1 align="center">猫知道 MeowKnow</h1>
 
-**遇见每一只猫，了解它是谁**
+<p align="center">
+  <strong>遇见每一只猫，了解它是谁</strong>
+</p>
 
 ---
 
