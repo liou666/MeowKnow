@@ -1,37 +1,10 @@
-"use client";
-
 import Image from "next/image";
-import { useEffect, useRef } from "react";
-import { useTranslations, useLocale } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { AppleIcon, CareIcons } from "./icons";
+import AnimatedSection from "./AnimatedSection";
 
 const APP_STORE_LINK = "https://apps.apple.com/app/id6758228626";
-
-function useFadeInOnScroll() {
-  const ref = useRef<HTMLElement>(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("animate-fade-in-up");
-          }
-        });
-      },
-      { threshold: 0.1, rootMargin: "0px 0px -50px 0px" }
-    );
-
-    if (ref.current) {
-      observer.observe(ref.current);
-    }
-
-    return () => observer.disconnect();
-  }, []);
-
-  return ref;
-}
 
 function FeatureCard({
   title,
@@ -42,9 +15,8 @@ function FeatureCard({
   description: string;
   highlights: string[];
 }) {
-  const ref = useFadeInOnScroll();
   return (
-    <section ref={ref} className="card p-6 sm:p-8 opacity-0">
+    <AnimatedSection className="card p-6 sm:p-8">
       <h3 className="text-xl sm:text-2xl font-semibold mb-3">{title}</h3>
       <p className="text-text-secondary mb-5 leading-relaxed">{description}</p>
       <ul className="space-y-2">
@@ -55,7 +27,7 @@ function FeatureCard({
           </li>
         ))}
       </ul>
-    </section>
+    </AnimatedSection>
   );
 }
 
@@ -77,13 +49,15 @@ function CareDimensionCard({
   );
 }
 
-export default function HomePage() {
-  const t = useTranslations();
-  const locale = useLocale();
+type Props = {
+  locale: string;
+};
+
+export default async function HomePage({ locale }: Props) {
+  const t = await getTranslations();
 
   const screenshotPath = locale === "zh" ? "/zh/hero-screenshot.png" : "/en/hero-screenshot.png";
 
-  // Get other languages for the language switcher
   const otherLanguages = {
     en: { zh: "中文", fr: "Français" },
     zh: { en: "English", fr: "Français" },
