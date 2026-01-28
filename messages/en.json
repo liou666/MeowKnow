@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "MeowKnow - Every cat you meet, learn who they are",
+    "description": "Identify cat breeds with photos, build your personal cat collection. Syncs via iCloud."
+  },
+  "nav": {
+    "appName": "MeowKnow",
+    "download": "Download"
+  },
+  "hero": {
+    "tagline": "Every cat you meet, learn who they are",
+    "subtitle": "Identify cat breeds with photos, build your personal cat collection",
+    "badge1": "70+ Common Breeds",
+    "badge2": "📸 Photo Recognition",
+    "badge3": "☁️ iCloud Sync",
+    "cta": "Download on App Store",
+    "requirement": "Free to use · iOS 17.0+"
+  },
+  "features": {
+    "sectionTitle": "Key Features",
+    "sectionSubtitle": "From recognition to collection, from learning to care tips",
+    "card1": {
+      "title": "Snap a Photo, Identify the Breed",
+      "description": "Met a cute cat? Take a photo and let AI identify its breed. Supports 70+ breeds including British Shorthair, Ragdoll, and more. Clear front-facing photos work best.",
+      "highlight1": "Real-time camera recognition",
+      "highlight2": "Select photos from library",
+      "highlight3": "Smart object segmentation",
+      "highlight4": "Name the cats you meet",
+      "highlight5": "Optional location tagging"
+    },
+    "card2": {
+      "title": "Build Your Cat Collection",
+      "description": "Every cat you meet becomes part of your story. Collect different breeds, unlock your cat encyclopedia, and see which cities you've encountered cats in.",
+      "highlight1": "Browse by breed category",
+      "highlight2": "Track unlocked breeds",
+      "highlight3": "View city distribution",
+      "highlight4": "See details of each cat"
+    },
+    "card3": {
+      "title": "70+ Breed Database",
+      "description": "Access information on 70 common cat breeds, including breed profiles, coat characteristics, and origins.",
+      "highlight1": "Shorthair (27): British Shorthair, American Shorthair, Siamese...",
+      "highlight2": "Longhair (24): Ragdoll, Maine Coon, Persian...",
+      "highlight3": "Curly (6): Cornish Rex, Devon Rex...",
+      "highlight4": "Special (16): Sphynx, Bengal..."
+    },
+    "card4": {
+      "title": "Breed Info & Care Tips",
+      "description": "Each breed comes with basic information and care references to help you better understand and care for cats.",
+      "highlight1": "Breed profile & coat features",
+      "highlight2": "Origin & fun facts",
+      "highlight3": "6-dimension care tips (grooming, diet, exercise, etc.)"
+    }
+  },
+  "care": {
+    "sectionTitle": "6-Dimension Care Guide",
+    "sectionSubtitle": "Care information organized across six key dimensions for each breed",
+    "grooming": { "title": "Grooming", "description": "Coat care frequency & methods" },
+    "diet": { "title": "Diet", "description": "Feeding tips & nutrition" },
+    "exercise": { "title": "Exercise", "description": "Activity & play needs" },
+    "social": { "title": "Social", "description": "Personality & companionship" },
+    "health": { "title": "Health", "description": "Common issues & prevention" },
+    "environment": { "title": "Environment", "description": "Living space requirements" }
+  },
+  "value": {
+    "sectionTitle": "Why MeowKnow",
+    "prop1": {
+      "title": "Not just recognition, but collection",
+      "description": "Every encounter becomes part of your personal cat collection."
+    },
+    "prop2": {
+      "title": "More than a name, a full understanding",
+      "description": "Explore breed profiles and care tips to truly know each cat."
+    },
+    "prop3": {
+      "title": "Your data stays yours",
+      "description": "All records stored locally and synced via iCloud."
+    },
+    "prop4": {
+      "title": "Simple, quiet, focused",
+      "description": "Clean interface, focused on recognition and collection."
+    }
+  },
+  "cta": {
+    "title": "Start Your Cat Collection Journey",
+    "subtitle": "Every cat you meet deserves to be remembered",
+    "button": "Download on App Store"
+  },
+  "footer": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "support": "Support",
+    "copyright": "MeowKnow"
+  },
+  "languages": {
+    "zh": "中文",
+    "fr": "Français"
+  },
+  "privacy": {
+    "pageTitle": "Privacy Policy - MeowKnow",
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: January 2025",
+    "backHome": "Back to Home",
+    "overview": {
+      "title": "Overview",
+      "content": "MeowKnow (\"we\") values your privacy and personal information protection. This Privacy Policy explains how we collect, use, and protect your information when you use our app."
+    },
+    "collection": {
+      "title": "Information Collection",
+      "intro": "When you use our app, we may collect the following information:",
+      "photo": {
+        "title": "1. Photo Data",
+        "content1": "Photos you take or select for cat breed recognition.",
+        "content2": "These photos are only used for recognition and are processed locally on your device by default. We do not store or use them for other purposes."
+      },
+      "location": {
+        "title": "2. Location Information (Optional)",
+        "content1": "With your explicit permission, we may record the location when you take photos to display your cat collection footprint within the app.",
+        "content2": "Location is an optional permission that you can disable at any time in system settings."
+      },
+      "device": {
+        "title": "3. Device Information",
+        "content": "We may collect limited device information (such as system version and device model) to improve app stability and optimize user experience. This information is not used to identify you personally."
+      }
+    },
+    "usage": {
+      "title": "Information Use",
+      "intro": "The information we collect is only used for:",
+      "item1": "Providing cat breed recognition features",
+      "item2": "Recording and displaying your cat collection and progress",
+      "item3": "Improving app features and user experience"
+    },
+    "storage": {
+      "title": "Data Storage",
+      "content1": "Your cat collection and recognition records are stored locally on your device and synced across your devices via Apple's iCloud service.",
+      "content2": "Synced data is tied to your Apple ID. We do not access, store, or process your iCloud data, nor do we store data on our own servers."
+    },
+    "thirdParty": {
+      "title": "Third-Party Services",
+      "content1": "To provide certain features (such as image recognition), our app may use third-party technical services.",
+      "content2": "In this process, relevant data is only used to complete the corresponding function and will not be used for advertising or other commercial purposes."
+    },
+    "rights": {
+      "title": "Your Rights",
+      "intro": "You have the right to:",
+      "item1": "Access and manage your in-app data",
+      "item2": "Delete your information by clearing app data or uninstalling the app",
+      "item3": "Refuse or revoke optional permissions such as location access"
+    },
+    "updates": {
+      "title": "Policy Updates",
+      "content": "We may update this Privacy Policy from time to time. Updated content will be announced within the app or on this page."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "content": "If you have any questions about this Privacy Policy, please contact us at:"
+    }
+  },
+  "terms": {
+    "pageTitle": "Terms of Use - MeowKnow",
+    "title": "Terms of Use",
+    "lastUpdated": "Last updated: January 2025",
+    "backHome": "Back to Home",
+    "acceptance": {
+      "title": "Acceptance of Terms",
+      "content": "By downloading, installing, or using MeowKnow (\"the App\"), you agree to be bound by these Terms of Use. If you do not agree to these terms, please do not use the App."
+    },
+    "service": {
+      "title": "Service Description",
+      "content": "MeowKnow provides cat breed recognition features based on photos, allowing users to collect and record the cats they encounter."
+    },
+    "usage": {
+      "title": "Usage Guidelines",
+      "intro": "When using the App, you agree to:",
+      "item1": "Use the App only for lawful purposes",
+      "item2": "Not attempt to interfere with, damage, or gain unauthorized access to the App",
+      "item3": "Not upload content that infringes intellectual property or contains illegal information"
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "item1": "Recognition results are for reference only and do not constitute professional or authoritative judgment.",
+      "item2": "We are not responsible for decisions made based on recognition results.",
+      "item3": "The App's availability and features may change, and we reserve the right to modify or terminate services at any time."
+    },
+    "ip": {
+      "title": "Intellectual Property",
+      "content": "All content, design, icons, images, and code of the App are protected by copyright. Without authorization, no one may copy, modify, or distribute any part of the App."
+    },
+    "changes": {
+      "title": "Terms Changes",
+      "content": "We may update these Terms of Use from time to time. Continued use of the App after updates constitutes acceptance of the new terms."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "content": "If you have any questions about these Terms of Use, please contact us at:"
+    }
+  },
+  "support": {
+    "pageTitle": "Help & Support - MeowKnow",
+    "title": "Help & Support",
+    "backHome": "Back to Home",
+    "contact": {
+      "title": "Contact Us",
+      "content": "If you have any questions, suggestions, or feedback, feel free to contact us:"
+    },
+    "faq": {
+      "title": "FAQ",
+      "q1": {
+        "question": "What if the recognition result is inaccurate?",
+        "answer1": "Cat breed recognition can be affected by photo clarity, lighting conditions, and shooting angle. We recommend taking clear front-facing photos for better results.",
+        "answer2": "Recognition results are for reference only and do not constitute professional or authoritative judgment."
+      },
+      "q2": {
+        "question": "Where is my data stored?",
+        "answer1": "Your cat collection and recognition records are stored locally on your device and automatically synced to your other devices via Apple iCloud.",
+        "answer2": "All data is tied to your Apple ID. We cannot access, view, or read your iCloud data."
+      },
+      "q3": {
+        "question": "How do I delete my data?",
+        "answer1": "You can clear local data within the app and disable iCloud sync for this app in system settings.",
+        "answer2": "After uninstalling, local data will be deleted. iCloud synced data can be managed and deleted in your system's iCloud settings."
+      },
+      "q4": {
+        "question": "Which cat breeds are supported?",
+        "answer1": "Currently supports recognition of 70+ common cat breeds, including shorthair, longhair, curly, and some special breeds.",
+        "answer2": "The breed database will continue to be optimized and updated."
+      },
+      "q5": {
+        "question": "Do I need internet to use the app?",
+        "answer1": "Cat breed recognition requires an internet connection.",
+        "answer2": "Your collected cat collection and breed information can be browsed offline."
+      },
+      "q6": {
+        "question": "Does the app access my location?",
+        "answer1": "Only with your explicit permission will the app record the location when you take photos, used to display your cat collection footprint within the app.",
+        "answer2": "You can disable this permission at any time in system settings."
+      }
+    },
+    "about": {
+      "title": "About the App",
+      "name": "App Name:",
+      "requirements": "System Requirements:"
+    }
+  }
+}

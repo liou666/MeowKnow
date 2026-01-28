@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "MeowKnow - Chaque chat que vous rencontrez, découvrez qui il est",
+    "description": "Identifiez les races de chats par photo, créez votre collection personnelle. Synchronisation iCloud."
+  },
+  "nav": {
+    "appName": "MeowKnow",
+    "download": "Télécharger"
+  },
+  "hero": {
+    "tagline": "Chaque chat que vous rencontrez, découvrez qui il est",
+    "subtitle": "Identifiez les races de chats par photo, créez votre collection personnelle",
+    "badge1": "70+ races courantes",
+    "badge2": "📸 Reconnaissance photo",
+    "badge3": "☁️ Sync iCloud",
+    "cta": "Télécharger sur App Store",
+    "requirement": "Gratuit · iOS 17.0+"
+  },
+  "features": {
+    "sectionTitle": "Fonctionnalités",
+    "sectionSubtitle": "De la reconnaissance à la collection, de l'apprentissage aux conseils de soins",
+    "card1": {
+      "title": "Prenez une photo, identifiez la race",
+      "description": "Vous avez rencontré un chat mignon ? Prenez une photo et laissez l'IA identifier sa race. Supporte plus de 70 races dont le British Shorthair, le Ragdoll, et plus encore.",
+      "highlight1": "Reconnaissance en temps réel",
+      "highlight2": "Sélection depuis la galerie",
+      "highlight3": "Segmentation intelligente",
+      "highlight4": "Nommez les chats rencontrés",
+      "highlight5": "Géolocalisation optionnelle"
+    },
+    "card2": {
+      "title": "Créez votre collection de chats",
+      "description": "Chaque chat que vous rencontrez fait partie de votre histoire. Collectionnez différentes races, débloquez votre encyclopédie féline.",
+      "highlight1": "Navigation par catégorie de race",
+      "highlight2": "Suivi des races débloquées",
+      "highlight3": "Distribution par ville",
+      "highlight4": "Détails de chaque chat"
+    },
+    "card3": {
+      "title": "Base de données 70+ races",
+      "description": "Accédez aux informations sur 70 races de chats courantes, incluant les profils, caractéristiques du pelage et origines.",
+      "highlight1": "Poil court (27) : British Shorthair, American Shorthair, Siamois...",
+      "highlight2": "Poil long (24) : Ragdoll, Maine Coon, Persan...",
+      "highlight3": "Poil frisé (6) : Cornish Rex, Devon Rex...",
+      "highlight4": "Spéciales (16) : Sphynx, Bengal..."
+    },
+    "card4": {
+      "title": "Infos race & conseils soins",
+      "description": "Chaque race est accompagnée d'informations de base et de conseils pour mieux comprendre et prendre soin des chats.",
+      "highlight1": "Profil de race & pelage",
+      "highlight2": "Origine & anecdotes",
+      "highlight3": "Conseils soins en 6 dimensions"
+    }
+  },
+  "care": {
+    "sectionTitle": "Guide de soins en 6 dimensions",
+    "sectionSubtitle": "Informations de soins organisées en six dimensions clés pour chaque race",
+    "grooming": { "title": "Toilettage", "description": "Fréquence & méthodes de soin" },
+    "diet": { "title": "Alimentation", "description": "Conseils & nutrition" },
+    "exercise": { "title": "Exercice", "description": "Activité & besoins de jeu" },
+    "social": { "title": "Social", "description": "Personnalité & compagnie" },
+    "health": { "title": "Santé", "description": "Problèmes courants & prévention" },
+    "environment": { "title": "Environnement", "description": "Besoins d'espace de vie" }
+  },
+  "value": {
+    "sectionTitle": "Pourquoi MeowKnow",
+    "prop1": {
+      "title": "Pas seulement reconnaissance, mais collection",
+      "description": "Chaque rencontre devient partie de votre collection personnelle."
+    },
+    "prop2": {
+      "title": "Plus qu'un nom, une compréhension complète",
+      "description": "Explorez les profils de race et conseils pour vraiment connaître chaque chat."
+    },
+    "prop3": {
+      "title": "Vos données restent les vôtres",
+      "description": "Tous les enregistrements stockés localement et synchronisés via iCloud."
+    },
+    "prop4": {
+      "title": "Simple, discret, concentré",
+      "description": "Interface épurée, focalisée sur la reconnaissance et la collection."
+    }
+  },
+  "cta": {
+    "title": "Commencez votre collection de chats",
+    "subtitle": "Chaque chat que vous rencontrez mérite d'être mémorisé",
+    "button": "Télécharger sur App Store"
+  },
+  "footer": {
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "support": "Support",
+    "copyright": "MeowKnow"
+  },
+  "languages": {
+    "en": "English",
+    "zh": "中文"
+  },
+  "privacy": {
+    "pageTitle": "Politique de confidentialité - MeowKnow",
+    "title": "Politique de confidentialité",
+    "lastUpdated": "Dernière mise à jour : Janvier 2025",
+    "backHome": "Retour à l'accueil",
+    "overview": {
+      "title": "Aperçu",
+      "content": "MeowKnow (\"nous\") accorde une grande importance à votre vie privée et à la protection de vos informations personnelles. Cette politique de confidentialité explique comment nous collectons, utilisons et protégeons vos informations lorsque vous utilisez notre application."
+    },
+    "collection": {
+      "title": "Collecte d'informations",
+      "intro": "Lorsque vous utilisez notre application, nous pouvons collecter les informations suivantes :",
+      "photo": {
+        "title": "1. Données photo",
+        "content1": "Photos que vous prenez ou sélectionnez pour la reconnaissance de race de chat.",
+        "content2": "Ces photos sont uniquement utilisées pour la reconnaissance et sont traitées localement sur votre appareil par défaut. Nous ne les stockons pas et ne les utilisons pas à d'autres fins."
+      },
+      "location": {
+        "title": "2. Informations de localisation (Optionnel)",
+        "content1": "Avec votre permission explicite, nous pouvons enregistrer la localisation lorsque vous prenez des photos pour afficher votre empreinte de collection de chats dans l'application.",
+        "content2": "La localisation est une permission optionnelle que vous pouvez désactiver à tout moment dans les paramètres système."
+      },
+      "device": {
+        "title": "3. Informations sur l'appareil",
+        "content": "Nous pouvons collecter des informations limitées sur l'appareil (comme la version du système et le modèle) pour améliorer la stabilité de l'application et optimiser l'expérience utilisateur. Ces informations ne sont pas utilisées pour vous identifier personnellement."
+      }
+    },
+    "usage": {
+      "title": "Utilisation des informations",
+      "intro": "Les informations que nous collectons sont uniquement utilisées pour :",
+      "item1": "Fournir des fonctionnalités de reconnaissance de race de chat",
+      "item2": "Enregistrer et afficher votre collection de chats et votre progression",
+      "item3": "Améliorer les fonctionnalités de l'application et l'expérience utilisateur"
+    },
+    "storage": {
+      "title": "Stockage des données",
+      "content1": "Votre collection de chats et vos enregistrements de reconnaissance sont stockés localement sur votre appareil et synchronisés sur vos appareils via le service iCloud d'Apple.",
+      "content2": "Les données synchronisées sont liées à votre Apple ID. Nous n'accédons pas, ne stockons pas et ne traitons pas vos données iCloud, et nous ne stockons pas de données sur nos propres serveurs."
+    },
+    "thirdParty": {
+      "title": "Services tiers",
+      "content1": "Pour fournir certaines fonctionnalités (comme la reconnaissance d'image), notre application peut utiliser des services techniques tiers.",
+      "content2": "Dans ce processus, les données pertinentes sont uniquement utilisées pour accomplir la fonction correspondante et ne seront pas utilisées à des fins publicitaires ou commerciales."
+    },
+    "rights": {
+      "title": "Vos droits",
+      "intro": "Vous avez le droit de :",
+      "item1": "Accéder et gérer vos données dans l'application",
+      "item2": "Supprimer vos informations en effaçant les données de l'application ou en désinstallant l'application",
+      "item3": "Refuser ou révoquer les permissions optionnelles comme l'accès à la localisation"
+    },
+    "updates": {
+      "title": "Mises à jour de la politique",
+      "content": "Nous pouvons mettre à jour cette politique de confidentialité de temps en temps. Le contenu mis à jour sera annoncé dans l'application ou sur cette page."
+    },
+    "contact": {
+      "title": "Nous contacter",
+      "content": "Si vous avez des questions concernant cette politique de confidentialité, veuillez nous contacter à :"
+    }
+  },
+  "terms": {
+    "pageTitle": "Conditions d'utilisation - MeowKnow",
+    "title": "Conditions d'utilisation",
+    "lastUpdated": "Dernière mise à jour : Janvier 2025",
+    "backHome": "Retour à l'accueil",
+    "acceptance": {
+      "title": "Acceptation des conditions",
+      "content": "En téléchargeant, installant ou utilisant MeowKnow (\"l'Application\"), vous acceptez d'être lié par ces Conditions d'utilisation. Si vous n'acceptez pas ces conditions, veuillez ne pas utiliser l'Application."
+    },
+    "service": {
+      "title": "Description du service",
+      "content": "MeowKnow fournit des fonctionnalités de reconnaissance de race de chat basées sur des photos, permettant aux utilisateurs de collecter et d'enregistrer les chats qu'ils rencontrent."
+    },
+    "usage": {
+      "title": "Directives d'utilisation",
+      "intro": "En utilisant l'Application, vous acceptez de :",
+      "item1": "Utiliser l'Application uniquement à des fins légales",
+      "item2": "Ne pas tenter d'interférer, d'endommager ou d'obtenir un accès non autorisé à l'Application",
+      "item3": "Ne pas télécharger de contenu qui enfreint la propriété intellectuelle ou contient des informations illégales"
+    },
+    "disclaimer": {
+      "title": "Avertissement",
+      "item1": "Les résultats de reconnaissance sont donnés à titre indicatif et ne constituent pas un jugement professionnel ou faisant autorité.",
+      "item2": "Nous ne sommes pas responsables des décisions prises sur la base des résultats de reconnaissance.",
+      "item3": "La disponibilité et les fonctionnalités de l'Application peuvent changer, et nous nous réservons le droit de modifier ou de mettre fin aux services à tout moment."
+    },
+    "ip": {
+      "title": "Propriété intellectuelle",
+      "content": "Tout le contenu, le design, les icônes, les images et le code de l'Application sont protégés par le droit d'auteur. Sans autorisation, personne ne peut copier, modifier ou distribuer aucune partie de l'Application."
+    },
+    "changes": {
+      "title": "Modifications des conditions",
+      "content": "Nous pouvons mettre à jour ces Conditions d'utilisation de temps en temps. L'utilisation continue de l'Application après les mises à jour constitue l'acceptation des nouvelles conditions."
+    },
+    "contact": {
+      "title": "Nous contacter",
+      "content": "Si vous avez des questions concernant ces Conditions d'utilisation, veuillez nous contacter à :"
+    }
+  },
+  "support": {
+    "pageTitle": "Aide & Support - MeowKnow",
+    "title": "Aide & Support",
+    "backHome": "Retour à l'accueil",
+    "contact": {
+      "title": "Nous contacter",
+      "content": "Si vous avez des questions, suggestions ou commentaires, n'hésitez pas à nous contacter :"
+    },
+    "faq": {
+      "title": "FAQ",
+      "q1": {
+        "question": "Que faire si le résultat de reconnaissance est inexact ?",
+        "answer1": "La reconnaissance de race de chat peut être affectée par la clarté de la photo, les conditions d'éclairage et l'angle de prise de vue. Nous recommandons de prendre des photos claires de face pour de meilleurs résultats.",
+        "answer2": "Les résultats de reconnaissance sont donnés à titre indicatif et ne constituent pas un jugement professionnel ou faisant autorité."
+      },
+      "q2": {
+        "question": "Où sont stockées mes données ?",
+        "answer1": "Votre collection de chats et vos enregistrements de reconnaissance sont stockés localement sur votre appareil et automatiquement synchronisés sur vos autres appareils via Apple iCloud.",
+        "answer2": "Toutes les données sont liées à votre Apple ID. Nous ne pouvons pas accéder, voir ou lire vos données iCloud."
+      },
+      "q3": {
+        "question": "Comment supprimer mes données ?",
+        "answer1": "Vous pouvez effacer les données locales dans l'application et désactiver la synchronisation iCloud pour cette application dans les paramètres système.",
+        "answer2": "Après désinstallation, les données locales seront supprimées. Les données synchronisées iCloud peuvent être gérées et supprimées dans les paramètres iCloud de votre système."
+      },
+      "q4": {
+        "question": "Quelles races de chats sont supportées ?",
+        "answer1": "Actuellement, supporte la reconnaissance de plus de 70 races de chats courantes, incluant poil court, poil long, frisé et certaines races spéciales.",
+        "answer2": "La base de données des races continuera d'être optimisée et mise à jour."
+      },
+      "q5": {
+        "question": "Ai-je besoin d'internet pour utiliser l'application ?",
+        "answer1": "La reconnaissance de race de chat nécessite une connexion internet.",
+        "answer2": "Votre collection de chats et les informations sur les races peuvent être consultées hors ligne."
+      },
+      "q6": {
+        "question": "L'application accède-t-elle à ma localisation ?",
+        "answer1": "Uniquement avec votre permission explicite, l'application enregistrera la localisation lorsque vous prenez des photos, utilisée pour afficher votre empreinte de collection de chats dans l'application.",
+        "answer2": "Vous pouvez désactiver cette permission à tout moment dans les paramètres système."
+      }
+    },
+    "about": {
+      "title": "À propos de l'application",
+      "name": "Nom de l'application :",
+      "requirements": "Configuration requise :"
+    }
+  }
+}
