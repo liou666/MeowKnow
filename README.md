@@ -1,3 +1,5 @@
+<img src="public/logo.png" width="80" height="80" alt="MeowKnow">
+
 # MeowKnow
 
 **Every cat you meet, learn who they are**

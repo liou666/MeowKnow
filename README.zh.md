@@ -1,3 +1,5 @@
+<img src="public/logo.png" width="80" height="80" alt="猫知道">
+
 # 猫知道 MeowKnow
 
 **遇见每一只猫，了解它是谁**
