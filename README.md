@@ -10,11 +10,11 @@
 
 ---
 
-MeowKnow is an AI-powered cat breed recognition app. Identify cats, collect them all, and build your personal cat encyclopedia.
+MeowKnow is an AI-powered cat breed recognition app. Identify cats, collect them all, and build your personal cat catalog.
 
 ## Features
 
-- **Cat Collection** - Your personal cat encyclopedia. Collect every cat you meet and build a unique catalog that's yours alone
+- **Cat Collection** - Collect every cat you meet and build your own unique catalog
 - **Smart Recognition** - Snap a photo to instantly identify cat breeds with AI
 - **Breed Encyclopedia** - Explore 70+ breeds with personality traits and care guides
 - **iCloud Sync** - Secure storage with seamless multi-device sync
