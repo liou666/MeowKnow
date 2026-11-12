@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# TanStack Start / Cloudflare
+/dist/
+/.wrangler/
+/.tanstack/
+.dev.vars*
+worker-configuration.d.ts
+!.env.example

@@ -1,5 +1,3 @@
-"use client";
-
 import { useEffect, useRef } from "react";
 
 export default function AnimatedSection({
@@ -31,7 +29,7 @@ export default function AnimatedSection({
   }, []);
 
   return (
-    <section ref={ref} className={`opacity-0 ${className}`}>
+    <section ref={ref} className={className}>
       {children}
     </section>
   );

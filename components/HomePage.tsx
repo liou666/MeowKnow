@@ -1,5 +1,5 @@
-import Image from "next/image";
-import { getTranslations } from "next-intl/server";
+import { useTranslations } from "use-intl";
+import type { Locale } from "@/i18n/config";
 import { Link } from "@/i18n/navigation";
 import { AppleIcon, CareIcons } from "./icons";
 import AnimatedSection from "./AnimatedSection";
@@ -50,11 +50,11 @@ function CareDimensionCard({
 }
 
 type Props = {
-  locale: string;
+  locale: Locale;
 };
 
-export default async function HomePage({ locale }: Props) {
-  const t = await getTranslations();
+export default function HomePage({ locale }: Props) {
+  const t = useTranslations();
 
   const screenshotPath = locale === "zh" ? "/zh/hero-screenshot.png" : "/en/hero-screenshot.png";
 
@@ -71,7 +71,7 @@ export default async function HomePage({ locale }: Props) {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-2">
-              <Image src="/logo.png" alt={t("nav.appName")} width={42} height={42} className="rounded-lg" />
+              <img src="/logo.png" alt={t("nav.appName")} width={42} height={42} className="rounded-lg" />
               <span className="font-semibold text-lg">{t("nav.appName")}</span>
             </div>
             <a
@@ -123,12 +123,13 @@ export default async function HomePage({ locale }: Props) {
 
             <div className="relative flex justify-center">
               <div className="float-animation">
-                <Image
+                <img
                   src={screenshotPath}
                   alt={`${t("nav.appName")} App Screenshot`}
                   width={300}
                   height={533}
-                  priority
+                  fetchPriority="high"
+                  decoding="async"
                 />
               </div>
               <div className="absolute -top-4 -right-4 w-20 h-20 bg-primary/10 rounded-full blur-2xl" />
@@ -267,7 +268,7 @@ export default async function HomePage({ locale }: Props) {
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-2">
-              <Image src="/logo.png" alt={t("nav.appName")} width={42} height={42} className="rounded-lg" />
+              <img src="/logo.png" alt={t("nav.appName")} width={42} height={42} className="rounded-lg" />
               <span className="font-semibold">{t("nav.appName")}</span>
             </div>
 

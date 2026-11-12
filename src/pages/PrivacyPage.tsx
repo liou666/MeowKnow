@@ -1,25 +1,10 @@
-import { setRequestLocale, getTranslations } from "next-intl/server";
-import Image from "next/image";
+import { useTranslations } from "use-intl";
 import { Link } from "@/i18n/navigation";
 
-type Props = {
-  params: Promise<{ locale: string }>;
-};
-
-export async function generateMetadata({ params }: Props) {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "privacy" });
-  return {
-    title: t("pageTitle"),
-  };
-}
-
-export default async function PrivacyPage({ params }: Props) {
-  const { locale } = await params;
-  setRequestLocale(locale);
-  const t = await getTranslations("privacy");
-  const nav = await getTranslations("nav");
-  const footer = await getTranslations("footer");
+export default function PrivacyPage() {
+  const t = useTranslations("privacy");
+  const nav = useTranslations("nav");
+  const footer = useTranslations("footer");
 
   return (
     <div className="min-h-screen bg-background">
@@ -27,7 +12,7 @@ export default async function PrivacyPage({ params }: Props) {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <Link href="/" className="flex items-center gap-2">
-              <Image src="/logo.png" alt={nav("appName")} width={42} height={42} className="rounded-lg" />
+              <img src="/logo.png" alt={nav("appName")} width={42} height={42} className="rounded-lg" />
               <span className="font-semibold text-lg">{nav("appName")}</span>
             </Link>
           </div>
