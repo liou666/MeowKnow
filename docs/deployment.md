@@ -17,4 +17,4 @@ The migration was performed on 2026-11-12. Before the move, Vercel returned HTTP
 
 Cloudflare Custom Domains owns the replacement web records. To revert to the previous host, remove these custom domain bindings and restore the two records above. Keep mail, verification and other unrelated DNS records intact.
 
-The current deployment is made from the local migration branch. Git-based automatic deployments are a separate setup: connect the GitHub repository to Workers Builds, select Node.js 22, set `VITE_GA_ID` as a build variable, use `pnpm build` as build command and `pnpm exec wrangler deploy` as deploy command.
+The deployment source is the repository's `main` branch. Deployments currently run through `pnpm deploy`. Git-based automatic deployments are a separate setup: connect the GitHub repository to Workers Builds, select Node.js 22, set `VITE_GA_ID` as a build variable, use `pnpm build` as build command and `pnpm exec wrangler deploy` as deploy command.
