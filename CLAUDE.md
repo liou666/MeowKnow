@@ -10,7 +10,7 @@ This is the MeowKnow landing site, built with TanStack Start, TanStack Router, R
 - `pnpm typecheck`, `pnpm lint`, `pnpm test`: validation
 - `pnpm preview --port 4173 --strictPort`: preview the production build
 - `pnpm test:smoke [base-url]`: verify all 12 routes, metadata, redirects and assets against the preview/deployment
-- `pnpm deploy`: build and deploy with Wrangler
+- `pnpm run deploy`: build and deploy with Wrangler
 
 ## Structure
 
